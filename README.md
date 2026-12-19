@@ -32,7 +32,7 @@ Solo-built multi-tenant AI SaaS for employee engagement, with OpenAI insights an
 
 ### AutoLeap
 
-Automotive shop-management SaaS for 5,000+ auto-repair shops. 2,800+ commits.
+Automotive shop-management SaaS used by 5,000+ auto-repair shops. 2,800+ commits across 10+ modules I own end to end.
 
 <sub>Angular · TypeScript · Node.js · MongoDB</sub>
 
@@ -44,7 +44,7 @@ Automotive shop-management SaaS for 5,000+ auto-repair shops. 2,800+ commits.
 
 ### BWL League
 
-Multi-role sports platform with Supabase RLS and realtime scores.
+Multi-role sports platform with admin, coach and team access, Supabase row-level security and realtime scores.
 
 <sub>Next.js · Supabase · PostgreSQL</sub>
 
@@ -58,7 +58,7 @@ Multi-role sports platform with Supabase RLS and realtime scores.
 
 ### Apex Logistics
 
-GCC freight and driver marketplace built with React 19 and TanStack.
+GCC freight and driver marketplace built with React 19 and TanStack, with offline-first PWA support.
 
 <sub>React 19 · TanStack · Firestore</sub>
 
@@ -70,7 +70,7 @@ GCC freight and driver marketplace built with React 19 and TanStack.
 
 ### JobHunter
 
-AI job search agent that tailors a CV for every posting.
+AI job search agent built with Next.js and the Claude API that tailors a CV for every job posting.
 
 <sub>Next.js · TypeScript · Claude AI</sub>
 
@@ -82,11 +82,11 @@ AI job search agent that tailors a CV for every posting.
 
 ### AI API Cost MCP
 
-Published MCP server that estimates and compares OpenAI, Claude and Gemini API costs, margins and break-even prices for SaaS features.
+Published MCP server that compares OpenAI, Claude and Gemini API costs, margins and break-even prices.
 
 <sub>Node.js · MCP · OpenAI · Claude · Gemini</sub>
 
-[Code](https://github.com/m-mustufa/ai-api-cost-mcp) · [npm](https://www.npmjs.com/package/ai-api-cost-mcp) · Listed in the official MCP Registry
+[Code](https://github.com/m-mustufa/ai-api-cost-mcp) · [npm](https://www.npmjs.com/package/ai-api-cost-mcp) · MCP Registry
 </td>
 </tr>
 <tr>
@@ -96,7 +96,7 @@ Published MCP server that estimates and compares OpenAI, Claude and Gemini API c
 
 ### Shopify Social Image
 
-Shopify app that auto-generates branded Open Graph images for products.
+Shopify app that auto-generates branded Open Graph images for products and writes them back to the store.
 
 <sub>Node.js · Shopify GraphQL · Sharp</sub>
 
