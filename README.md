@@ -8,7 +8,7 @@ SaaS & MVP Development · AI Integration (OpenAI, Claude, RAG, AI Agents) · Rea
 
 ### **10+ years** · **5,000+ shops** on AutoLeap · **2,000+ Shopify stores** via [StartStorez](https://startstorez.com/)
 
-<a href="https://www.linkedin.com/in/muhammad-mustafa-16477a99/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Muhammad Mustafa on LinkedIn" /></a> <a href="mailto:mustufa50@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Muhammad Mustafa" /></a> <a href="https://aisaaswithmustafa.com/"><img src="https://img.shields.io/badge/Portfolio-2ec4b6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Muhammad Mustafa portfolio website" /></a>
+<a href="https://www.linkedin.com/in/muhammad-mustafa-16477a99/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Muhammad Mustafa on LinkedIn" /></a> <a href="mailto:mustufa50@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Muhammad Mustafa" /></a> <a href="https://aisaaswithmustafa.com/"><img src="https://img.shields.io/badge/Portfolio-2ec4b6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Muhammad Mustafa portfolio website" /></a> <a href="https://www.upwork.com/freelancers/mustafafullstack"><img src="https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Muhammad Mustafa on Upwork" /></a>
 
 ## 🚀 Featured Projects
 
