@@ -2,11 +2,11 @@
 
 ### Senior Full Stack SaaS & AI Developer | JavaScript, TypeScript, React, Next.js, Angular, Node.js
 
-Hi, I'm **Muhammad Mustafa**, a **Senior Full-Stack SaaS & AI Developer** with 10+ years of experience. As a full stack developer, I build production SaaS platforms, AI features and scalable web apps with **React, Next.js, Angular, Node.js and TypeScript**, for startups and businesses in the UAE and worldwide.
+Hi, I'm a **Senior Full-Stack SaaS & AI Developer** with **10+** years of experience. As a full stack developer, I build production SaaS platforms, AI features and scalable web apps with **React, Next.js, Angular, Node.js and TypeScript**, for startups and businesses in the UAE and worldwide.
 
 SaaS & MVP Development · AI Integration (OpenAI, Claude, RAG, AI Agents) · React & Next.js Apps · Node.js APIs · Stripe Billing · Shopify Apps
 
-**10+ years** · **5,000+ shops** on AutoLeap · **2,000+ Shopify stores** via StartStorez
+**10+ years** · **5,000+ shops** on AutoLeap · **2,000+ Shopify stores** via [StartStorez]([url](https://startstorez.com/))
 
 <a href="https://www.linkedin.com/in/muhammad-mustafa-16477a99/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Muhammad Mustafa on LinkedIn" /></a> <a href="mailto:mustufa50@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Muhammad Mustafa" /></a> <a href="https://aisaaswithmustafa.com/"><img src="https://img.shields.io/badge/Portfolio-2ec4b6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Muhammad Mustafa portfolio website" /></a>
 
