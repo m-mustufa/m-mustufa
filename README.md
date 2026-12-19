@@ -78,6 +78,20 @@ AI job search agent that tailors a CV for every posting.
 </td>
 <td width="33%" valign="top">
 
+<a href="https://github.com/m-mustufa/ai-api-cost-mcp"><img src="https://aisaaswithmustafa.com/assets/img/ai-api-cost-calculator-linkedin-1200x627.jpg" alt="AI API Cost MCP server and calculator comparing OpenAI, Claude and Gemini API costs" width="100%" /></a>
+
+### AI API Cost MCP
+
+Published MCP server that estimates and compares OpenAI, Claude and Gemini API costs, margins and break-even prices for SaaS features.
+
+<sub>Node.js · MCP · OpenAI · Claude · Gemini</sub>
+
+[Code](https://github.com/m-mustufa/ai-api-cost-mcp) · [npm](https://www.npmjs.com/package/ai-api-cost-mcp) · Listed in the official MCP Registry
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
 <a href="https://github.com/m-mustufa/shopify-image-app"><img src="https://aisaaswithmustafa.com/assets/img/portfolio/shopify-social-image-automation-whatsapp-open-graph-nodejs-app-600w.jpg" alt="Shopify app that auto-generates branded Open Graph social images for products" width="100%" /></a>
 
 ### Shopify Social Image
