@@ -117,6 +117,12 @@ Shopify app that auto-generates branded Open Graph images for products and write
 
 <sub>React · Next.js · Angular · TypeScript · Node.js · Express · MongoDB · PostgreSQL · Supabase · Firebase · AWS · Vercel</sub>
 
+### ✍️ Latest writing
+
+- [Peppol UAE: What SaaS Developers Need to Know (2026)](https://aisaaswithmustafa.com/blog/peppol-uae-saas-developers.html)
+- [PINT AE validation errors](https://aisaaswithmustafa.com/blog/pint-ae-validation-errors.html)
+- [UAE e-invoicing SaaS integration](https://aisaaswithmustafa.com/blog/uae-einvoicing-saas-integration.html)
+
 ## 🤝 Let's build something
 
 Hire me for SaaS, AI and full-stack projects: [aisaaswithmustafa.com](https://aisaaswithmustafa.com/)
