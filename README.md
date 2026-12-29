@@ -123,6 +123,10 @@ Shopify app that auto-generates branded Open Graph images for products and write
 - [PINT AE validation errors](https://aisaaswithmustafa.com/blog/pint-ae-validation-errors.html)
 - [UAE e-invoicing SaaS integration](https://aisaaswithmustafa.com/blog/uae-einvoicing-saas-integration.html)
 
-## 🤝 Let's build something
+### 🤝 Work with me
+- [Shopify app development](https://aisaaswithmustafa.com/shopify-app-development-services.html)
+- [AI SaaS development](https://aisaaswithmustafa.com/ai-saas-development-services.html) (OpenAI, Claude, RAG, AI agents)
+- [UAE e-invoicing integration](https://aisaaswithmustafa.com/blog/uae-einvoicing-saas-integration.html) (Peppol, PINT AE)
+- Full-stack SaaS: React, Next.js, Node.js, Stripe billing
 
-Hire me for [Shopify app development](https://aisaaswithmustafa.com/shopify-app-development-services.html), UAE e-invoicing and full-stack SaaS: [aisaaswithmustafa.com](https://aisaaswithmustafa.com)
+Start here: [aisaaswithmustafa.com](https://aisaaswithmustafa.com)
