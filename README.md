@@ -125,4 +125,4 @@ Shopify app that auto-generates branded Open Graph images for products and write
 
 ## 🤝 Let's build something
 
-Hire me for SaaS, AI and full-stack projects: [aisaaswithmustafa.com](https://aisaaswithmustafa.com/)
+Hire me for [Shopify app development](https://aisaaswithmustafa.com/shopify-app-development-services.html), UAE e-invoicing and full-stack SaaS: [aisaaswithmustafa.com](https://aisaaswithmustafa.com)
